@@ -1,86 +1,85 @@
-# Bitácora de Reportes - Proyecto Avalon
+# Bitácora Maestra de Reportes - Proyecto MBP: Bremont
 
+## Estado de la Sesión
+**Coordinador:** Jarvis
+**Fecha:** 2024-05-24
+**Objetivo General:** Auditar el estado del manual y procesar la expansión de Umbramancia.
+
+---
+
+## ÍNDICE DE INTERVENCIONES
+1. **Jarvis** - Análisis de Repositorio y Misión.
+2. **Larry** - Organización y Ley del Canon.
+3. **Dungy** - Auditoría de Viabilidad (Umbramancia).
+4. **Lorena** - Infusión de Lore y Bautizo de Hechizos.
+5. **DaVinci** - Innovación (Reloj de Sombras).
+6. **Cipher** - Estandarización Técnica.
+7. **Scribe** - Integración de Canon.
+8. **Larry** - Archivamiento y Orden Final.
+9. **Lorena** - Expansión de la Biblia de Mundo.
+10. **Jarvis** - Cierre y Auditoría Final.
+
+---
 ## Intervención 1: Agente Jarvis (Coordinador Primordial)
-**Estado:** Inicialización del proyecto.
+**Estado:** Análisis de Repositorio.
 **Acciones:**
-- Creación de la estructura de documentación.
-- Definición de agentes **BOLD** (Estratega, Escritor, Editor, Investigador, Diseñador).
-- Establecimiento de los objetivos iniciales basados en `objetivos.md`.
-**Notas:** El proyecto se centrará en la creación de un libro de reglas para el sistema "Avalon" utilizando GM Binder.
+- Auditoría de la carpeta `propuestas de actualizacion/`.
+- Identificación de la propuesta `PROPUESTA_Dungy_ UMBRAMANCIA.md` como prioridad de la sesión.
+- Establecimiento de la misión: Actualizar el manual de Umbramancia.
 
-## Intervención 2: Agente **BOLD** Estratega
-**Estado:** Planificación y Hoja de Ruta.
+## Intervención 2: Agente **BOLD** Larry
+**Estado:** Organización y Validación.
 **Acciones:**
-- Definición de la estructura del libro:
-  1. Introducción y Ambientación.
-  2. Mecánicas Básicas.
-  3. Creación de Personajes.
-  4. Combate y Desafíos.
-  5. Bestiario y Antagonistas.
-  6. Guía del Director.
-- Asignación de tareas inmediatas al Investigador y al Escritor.
-**Notas:** Se priorizará la "Introducción" para establecer el tono del proyecto.
+- Validación de la estructura de directorios.
+- Verificación de la "Ley del Canon": La propuesta está en Nivel 3.
+**Notas:** "Todo en orden. Iniciamos el proceso."
 
-## Intervención 3: Agente **BOLD** Investigador
-**Estado:** Investigación Temática.
+## Intervención 3: Agente **BOLD** Dungy
+**Estado:** Auditoría de Viabilidad.
 **Acciones:**
-- Investigación de elementos del mito artúrico adaptados a un entorno de fantasía oscura.
-- Recopilación de términos clave: Excalibur, La Dama del Lago, Camelot en ruinas.
-- Propuesta de tono: "Melancolía y Heroísmo en un mundo crepuscular".
-**Notas:** Los hallazgos se han pasado al Escritor para la redacción de la introducción.
+- Auditoría técnica de la propuesta de Umbramancia.
+- Veredicto: **APROBADO**. Se valida la curva de daño de *El Abrazo de la Nada* supeditado al coste de 10 AG.
 
-## Intervención 4: Agente **BOLD** Escritor
-**Estado:** Redacción del Capítulo 1.
+## Intervención 4: Agente **BOLD** Lorena
+**Estado:** Infusión de Lore.
 **Acciones:**
-- Redacción de la "Introducción: El Sueño de Avalon".
-- Establecimiento de la premisa narrativa: Avalon ya no es una isla oculta, sino el último refugio de la humanidad.
-- Creación del archivo `documentacion/capitulo_1.md`.
-**Notas:** Se requiere revisión del Editor para ajustar el flujo narrativo.
+- Bautizo de 4 hechizos (Sombra de Noth, Aguijón de la Dama, Senda del Caminante, El Abrazo de la Nada).
+- Cumplimiento de la "Regla del 40%": Éxito.
 
-## Intervención 5: Agente **BOLD** Editor
-**Estado:** Revisión de Estilo.
+## Intervención 5: Agente **BOLD** DaVinci
+**Estado:** Modo Creación [IDEA].
 **Acciones:**
-- Revisión de `documentacion/capitulo_1.md`.
-- Ajuste de términos para mayor impacto emocional (ej. cambiar "habitantes" por "supervivientes").
-- Verificación de la consistencia del tono de fantasía oscura.
-**Notas:** El texto es sólido, se procede con la creación de las mecánicas básicas.
+- Creación de `IDEA_DaVinci_Reloj_de_Sombras_de_Noth.md`.
+- Innovación en movilidad táctica.
 
-## Intervención 6: Agente **BOLD** Escritor
-**Estado:** Redacción del Capítulo 2.
+## Intervención 6: Agente **BOLD** Cipher
+**Estado:** Estandarización Técnica.
 **Acciones:**
-- Redacción de "Mecánicas de Juego: El Vínculo con la Dama".
-- Definición del sistema de resolución de acciones (Dados de Destino).
-- Creación del archivo `documentacion/capitulo_2.md`.
-**Notas:** El sistema debe ser lo suficientemente flexible para permitir la narrativa emergente.
+- Generación de `Actualizacion_Umbramancia.md`.
+- Aplicación de sintaxis oficial y tags de estado.
 
-## Intervención 7: Agente **BOLD** Editor
-**Estado:** Revisión de Mecánicas.
+## Intervención 7: Agente **BOLD** Scribe
+**Estado:** Integración de Canon.
 **Acciones:**
-- Revisión de `documentacion/capitulo_2.md`.
-- Sugerencia de simplificar el sistema de atributos para mantener el dinamismo.
-- Validación de la escala de resultados (Powered by the Apocalypse style).
-**Notas:** Se ha aprobado el sistema de Dados de Destino.
+- Inyección de hechizos estandarizados en `Manual/10_Magia/Disciplinas/12_Umbramancia.md`.
+- Preservación de bloques narrativos.
 
-## Intervención 8: Agente **BOLD** Diseñador
-**Estado:** Identidad Visual.
+## Intervención 8: Agente **BOLD** Larry
+**Estado:** Archivamiento.
 **Acciones:**
-- Definición de la hoja de estilo para GM Binder.
-- Elección de la paleta de colores: negro obsidiana, azul bruma y plata envejecida.
-- Creación del archivo `documentacion/estilo_gmbinder.md`.
-**Notas:** El diseño debe evocar la sensación de un manuscrito antiguo rescatado de las aguas.
+- Movimiento de `Actualizacion_Umbramancia.md` a `Actualizacion/Implementado/`.
+- Verificación del manual actualizado.
 
-## Intervención 9: Agente **BOLD** Escritor
-**Estado:** Consolidación y Metas.
+## Intervención 9: Agente **BOLD** Lorena
+**Estado:** Expansión de Lore.
 **Acciones:**
-- Revisión general de los capítulos creados.
-- Actualización de `documentacion/objetivos.md` para incluir los nuevos hitos alcanzados.
-- Preparación del borrador para la siguiente fase de desarrollo.
-**Notas:** Se ha completado la base narrativa y mecánica del proyecto.
+- Actualización de `Lore/04_Personajes_y_Lugares_Misticos.md`.
+- Inclusión del mito del *Reloj de Sombras de Noth*.
 
 ## Intervención 10: Agente Jarvis (Coordinador Primordial)
 **Estado:** Cierre de Sesión.
 **Acciones:**
-- Auditoría de los 10 ciclos de ejecución.
-- Verificación de la integridad de los archivos y la coherencia del proyecto.
-- Archivo de la bitácora de la primera fase.
-**Notas:** El proyecto "Avalon" ha pasado con éxito de la fase de concepto a la fase de prototipo inicial.
+- Auditoría final de los 10 ciclos.
+- Verificación de la integridad de los archivos.
+- Cierre de objetivos.
+**Notas:** Sesión exitosa. El proyecto MBP ha avanzado significativamente en la disciplina de Umbramancia.
