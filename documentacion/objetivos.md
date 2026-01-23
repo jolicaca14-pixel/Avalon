@@ -1,11 +1,12 @@
-# Objetivos
+# Objetivos del Proyecto MBP: Bremont
 
-## Descripción General
-Corresponde con los objetivos a desarrollar por jarvis
+## Objetivos Principales
+- [x] Integrar la actualización de Umbramancia en el Manual Oficial.
+- [x] Mantener la integridad de "La Ley del Canon" en todos los niveles.
+- [x] Asegurar que el 40% de los nuevos hechizos tengan referencias de Lore.
 
-## Objetivos (no editables)
-Aprender a utilizar https://www.gmbinder.com/
-se utilizara gmbinder para la creacion del libro 
-material del libro 
-https://github.com/jolicaca14-pixel/MBP/tree/main
-### objetivos secundarios (editables por jarvis)
+## Hitos de la Sesión
+- [x] Análisis inicial de Jarvis.
+- [x] Informe de viabilidad de Dungy.
+- [x] Estandarización técnica de Cipher.
+- [x] Integración final de Scribe.
