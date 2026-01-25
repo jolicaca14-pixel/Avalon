@@ -24,6 +24,11 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Etiquetas:** Movilidad
 *   **Descripción:** Te vuelves invisible mientras te mueves. Te teletransportas 3 metros a un espacio desocupado que puedas ver. La invisibilidad termina si atacas o lanzas un hechizo.
 
+### 4. Aguijón de la Dama de Luto (Daga de Sombras)
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+*Un recuerdo doloroso de la Dama de Luto, materializado en una espina de oscuridad que busca el corazón de los que ríen bajo el sol.*
+Ataque de hechizo a distancia. Daño: **1d8 [PERFORANTE]**. Si el objetivo está **[OSCURECIDO]**, el daño aumenta a **2d8**.
+
 ---
 
 ## Hechizos Básicos
@@ -78,6 +83,11 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Alcance:** 20 metros
 *   **Duración:** Instantáneo
 *   **Descripción:** Proyectas una sombra perturbadora sobre los ojos de una criatura. El objetivo debe hacer una salvación de Sabiduría. Si falla, sufre **1 acumulación de [OFUSCADO]**.
+
+### 7. Senda del Caminante (Paso entre Sombras)
+**TIPO [ACCIÓN BONUS] (Coste: 3 AG)**
+*Dicen que los que dominan esta senda no caminan sobre el suelo, sino sobre los ecos de lo que fue y lo que será, ocultos en el manto de Noth.*
+Te teletransportas hasta 10 metros a un espacio desocupado que puedas ver y que esté en **[PENUMBRA]** o **[OSCURIDAD]**.
 
 ---
 
@@ -135,3 +145,13 @@ Haces que una sombra se mueva o cambie de forma.
 ### 4. El Abrazo de la Nada (Plaga de Sombras)
 **TIPO [ACCIÓN] (Coste: 10 AG)**
 Área de 10m. Daño: **5d8 [NECRÓTICO]**. Aplica 3 stacks de **[OSCURECIDO]**.
+
+---
+
+## ARTEFACTOS DE SOMBRA
+
+### Reloj de Sombras de Noth
+**TIPO [ARTEFACTO] (Latón Oscurecido)**
+*"Un fragmento del vacío que late con el ritmo de un corazón olvidado."*
+- **Mecánica Pasiva:** Mientras el portador esté en una zona de **[OSCURIDAD]**, el reloj acumula 1 carga por turno (Máximo 3).
+- **Mecánica Activa:** Consume 1 carga para realizar un **Senda del Caminante [ACCIÓN BONUS]** sin coste de AG.
