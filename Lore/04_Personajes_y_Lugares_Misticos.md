@@ -40,3 +40,4 @@ Este documento recopila las historias y leyendas detrás de algunos de los hechi
 *   **Las Fosas de Ma'karr**: Abismos naturales en la Región Sur. Se dice que son grietas en la realidad que conectan directamente con el Vacío de **Noth**, sirviendo como puntos de origen para los terrores Umbra.
 *   **Noth**: Entidad primordial (o lugar consciente) pre-existente a la creación. Es el vacío puro, el hambre de las sombras y el fin de toda luz.
 *   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado. Se dice que el reloj no mide el tiempo, sino la agonía de la luz, permitiendo a su portador saltar entre momentos de oscuridad absoluta.
+*   **La Capa de Éter**: Prenda tejida con los susurros de los que caminan entre mundos. Su tejido es tan fino que permite a quien la porta volverse una nota discordante en la realidad, deslizándose a través de la materia sólida por breves instantes. Inspirada en los viajes dimensionales del Errante.
