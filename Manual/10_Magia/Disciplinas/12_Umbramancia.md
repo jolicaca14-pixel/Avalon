@@ -6,7 +6,11 @@
 **TIPO [ACCIÓN] (Coste: 0 AG)**
 Haces que una sombra se mueva o cambie de forma.
 
-### 2. Drenaje de Sombra (Toque de Noth)
+### 2. Aguijón de la Dama de Luto (Daga de Sombras)
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+Ataque de hechizo a distancia. Alcance: 15m. Daño: **1d8 [PERFORANTE]**. Si el objetivo está en **[OSCURIDAD]**, el daño aumenta a **2d8**.
+
+### 3. Drenaje de Sombra (Toque de Noth)
 *   **Nivel:** Menor
 *   **Coste de Aguante (AG):** 1
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -15,7 +19,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Etiquetas:** Ofensivo, Movilidad
 *   **Descripción:** Un tentáculo de sombra se extiende hacia una criatura. Realizas un ataque de hechizo a distancia. Si impacta, recibe 1d8 de daño necrótico y su velocidad se reduce en 3 metros por un turno.
 
-### 3. Paso Sombrío (Danza de la Viuda)
+### 4. Paso Sombrío (Danza de la Viuda)
 *   **Nivel:** Menor
 *   **Coste de Aguante (AG):** 1
 *   **Tiempo de Lanzamiento:** 1 acción bonus
@@ -28,7 +32,15 @@ Haces que una sombra se mueva o cambie de forma.
 
 ## Hechizos Básicos
 
-### 1. Manto de Sombras (Velo de la Viuda Negra)
+### 1. Senda del Caminante Eterno (Paso en el Vacío)
+*   **Nivel:** Básico
+*   **Coste de Aguante (AG):** 3
+*   **Tiempo de Lanzamiento:** 1 acción
+*   **Alcance:** 10 metros
+*   **Duración:** Instantáneo
+*   **Etiquetas:** Movilidad
+*   **Descripción:** Te desvaneces en las sombras y reapareces hasta a 10m de distancia en un lugar con penumbra u oscuridad. No provoca ataques de oportunidad.
+### 2. Manto de Sombras (Velo de la Viuda Negra)
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 2
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -37,7 +49,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Etiquetas:** Utilidad
 *   **Descripción:** Tocas a una criatura voluntaria. La criatura tiene ventaja en las pruebas de Sigilo mientras permanezca en la penumbra o la oscuridad.
 
-### 2. Oscuridad
+### 3. Oscuridad
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 3
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -46,7 +58,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Etiquetas:** Utilidad
 *   **Descripción:** Creas una esfera de 5 metros de radio de oscuridad mágica. La oscuridad anula incluso la visión en la oscuridad.
 
-### 3. Tentáculos de Oscuridad (Abrazo de la Fosa)
+### 4. Tentáculos de Oscuridad (Abrazo de la Fosa)
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 3
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -55,7 +67,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Etiquetas:** Ofensivo, Movilidad
 *   **Descripción:** Una criatura que puedas ver es agarrada por zarcillos de sombra. Debe hacer una salvación de Fuerza. Si falla, queda apresada y recibe 1d6 de daño necrótico al principio de cada uno de sus turnos.
 
-### 4. Sombra Acosadora
+### 5. Sombra Acosadora
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 2
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -63,7 +75,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Duración:** Concentración, hasta 10 minutos (Mantenimiento: 1 AG/turno)
 *   **Descripción:** Eliges a una criatura que puedas ver. Una esquirla de tu sombra se adhiere a ella sin que lo note.
 
-### 5. Imagen Tenebrosa
+### 6. Imagen Tenebrosa
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 3
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -71,7 +83,7 @@ Haces que una sombra se mueva o cambie de forma.
 *   **Duración:** 1 minuto
 *   **Descripción:** Creas una réplica ilusoria y silenciosa de una criatura u objeto hecha de sombras.
 
-### 6. Mirada Ofuscante
+### 7. Mirada Ofuscante
 *   **Nivel:** Básico
 *   **Coste de Aguante (AG):** 2
 *   **Tiempo de Lanzamiento:** 1 acción
@@ -135,3 +147,13 @@ Haces que una sombra se mueva o cambie de forma.
 ### 4. El Abrazo de la Nada (Plaga de Sombras)
 **TIPO [ACCIÓN] (Coste: 10 AG)**
 Área de 10m. Daño: **5d8 [NECRÓTICO]**. Aplica 3 stacks de **[OSCURECIDO]**.
+
+---
+
+## Objetos Mágicos de la Disciplina
+
+### Reloj de Sombras de Noth (El Reloj Sin Horas)
+**TIPO [ARTEFACTO]**
+Objeto que requiere sintonía.
+- **Carga de Sombras:** Mientras el portador permanezca en **[OSCURIDAD]** total, el reloj gana 1 carga al inicio de su turno (Máximo 3).
+- **Eco del Vacío:** Como **[ACCIÓN BONUS]**, puedes consumir 1 carga para lanzar *Senda del Caminante Eterno* sin coste de AG.
