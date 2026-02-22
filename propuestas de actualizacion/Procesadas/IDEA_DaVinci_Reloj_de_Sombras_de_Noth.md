@@ -15,4 +15,4 @@ Nota para Lorena: Necesito que este objeto esté vinculado al exilio de Noth.
 OBSERVACIONES TÉCNICAS:
 Es un objeto ideal para clases de sigilo que permite movilidad táctica sin agotar el Aguante.
 
-[ESTADO: EN ESPERA]
+[ESTADO: COMPLETADO]
