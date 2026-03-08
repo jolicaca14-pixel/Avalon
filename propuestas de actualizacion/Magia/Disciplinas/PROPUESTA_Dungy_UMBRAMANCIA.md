@@ -1,86 +1,68 @@
-# PROPUESTA DE GRIMORIO: UMBRAMANCIA  (Revisión Dungy V3)
+# PROPUESTA DE GRIMORIO: UMBRAMANCIA  (Revisión Lorena V4)
 
-**Autora:** Dungy
-**Fecha:** 2026-01-18
-
-> **INSTRUCCIÓN PARA EL HUMANO:**
-> Para APROBAR este lore y aplicar los cambios oficiales al manual, cambia el nombre de este archivo a `Actualizacion UMBRAMANCIA.md` y muévelo a la carpeta `Actualizacion/`.
+**Autora:** Dungy & Lorena
+**Fecha:** 2024-05-24
 
 ---
-Este documento presenta una versión revisada y re-costeada del grimorio de Umbramancia
 
 ## Hechizos Menores (Trucos)
 
 ### 1. Sombra de Noth (Sombra Viviente)
-*   **Coste de Aguante (AG):** 0
-*   **Descripción:** Haces que una sombra se mueva o cambie de forma de manera antinatural.
+*   **Coste:** 0 AG
+*   **Lore:** Fragmentos de la voluntad del vacío que obedecen al lanzador.
 
-### 2. Toque Sombrío
-*   **Coste de Aguante (AG):** 1
-*   **Descripción:** Un ataque de hechizo cuerpo a cuerpo que inflige 1d4 de daño necrótico. Si atacas desde una sombra, el objetivo sufre 1 acumulación de **Oscurecido**.
+### 2. Caricia del Vacío (Toque Sombrío)
+*   **Coste:** 1 AG
+*   **Mecánica:** 1d4 necrótico + 1 acumulación de **[OSCURECIDO]**.
 
-### 3. Ocultar
-*   **Coste de Aguante (AG):** 1
-*   **Descripción:** Escondes un objeto pequeño en una sombra, haciéndolo invisible.
+### 3. Velo de Ma'karr (Ocultar)
+*   **Coste:** 1 AG
+*   **Lore:** Envuelve un objeto en la niebla impenetrable de las fosas.
 
 ---
 
 ## Hechizos Básicos
 
 ### 1. Aguijón de la Dama de Luto (Daga de Sombras)
-*   **Coste de Aguante (AG):** 2
-*   **Descripción:** Creas una daga de sombra solidificada y la lanzas. Es un ataque de hechizo a distancia que inflige 1d8 de daño perforante.
+*   **Coste:** 2 AG
 
 ### 2. Manto de Oscuridad
-*   **Coste de Aguante (AG):** 3
-*   **Descripción:** Creas una esfera de 5m de radio de oscuridad mágica que bloquea la visión normal.
+*   **Coste:** 3 AG
 
 ### 3. Senda del Caminante Eterno (Paso Sombrío)
-*   **Coste de Aguante (AG):** 4
-*   **Descripción:** Te teletransportas desde una sombra a otra que puedas ver a un máximo de 15m.
+*   **Coste:** 4 AG
 
-### 4. Drenaje de Esencia
-*   **Coste de Aguante (AG):** 3
-*   **Descripción:** Un objetivo a 5m debe hacer una salvación de Sabiduría o sufrir 1d6 de daño necrótico y 1 acumulación de **Vulnerable (Mágico)**.
+### 4. Drenaje de Esencia (Susurro de la Nada)
+*   **Coste:** 4 AG (Ajustado por Dungy)
+*   **Mecánica:** 1d6 necrótico + **[VULNERABLE (MÁGICO)]**.
 
 ---
 
 ## Hechizos Mayores
 
-### 1. Invisibilidad
-*   **Coste de Aguante (AG):** 5 (Mantenimiento: 2)
-*   **Descripción:** Te vuelves invisible. El efecto termina si atacas o lanzas un hechizo.
+### 1. Sudario del Espectro (Invisibilidad)
+*   **Coste:** 5 AG (Mantenimiento: 2)
+*   **Lore:** El cuerpo se funde con el plano de las sombras.
 
-### 2. Atadura Sombría
-*   **Coste de Aguante (AG):** 5
-*   **Descripción:** Tentáculos de sombra brotan del suelo y intentan apresar a un objetivo, aplicando el estado **Enredado**.
+### 2. Zarcillos de la Fosa (Atadura Sombría)
+*   **Coste:** 5 AG
+*   **Mecánica:** Aplica **[ENREDADO]**.
 
-### 3. Doble Sombrío
-*   **Coste de Aguante (AG):** 6
-*   **Descripción:** Creas un duplicado de ti mismo hecho de sombras que puede actuar y luchar.
+### 3. Reflejo del Espectro (Doble Sombrío)
+*   **Coste:** 6 AG
+*   **Mecánica:** Duplicado con HP igual a la mitad del HP del lanzador.
 
 ---
 
 ## Hechizos de Ritual / Supremos
 
-### 1. Forma de Sombra
-*   **Coste de Aguante (AG):** 9 (Mantenimiento: 3)
-*   **Descripción:** Te transformas en una sombra. Ganas resistencia a la mayoría de los daños físicos y puedes moverte a través de pequeños huecos.
+### 1. Avatar del Vacío (Forma de Sombra)
+*   **Coste:** 9 AG (Mantenimiento: 3)
+*   **Lore:** Conversión total en un ente de sombra pura.
 
 ### 2. El Abrazo de la Nada (Plaga de Sombras)
-*   **Coste de Aguante (AG):** 10
-*   **Descripción:** Invocas a criaturas sombrías en un área de 10m. Los enemigos en el área son atacados por las sombras, sufriendo 5d8 de daño necrótico y 3 acumulaciones de **Oscurecido**.
+*   **Coste:** 10 AG
 
-### 3. Viaje Sombrío
-*   **Coste de Aguante (AG):** 8
-*   **Descripción:** Te deslizas al plano de las sombras, permitiéndote viajar grandes distancias rápidamente.
----
-
-## OTROS DEPARTAMENTOS
-*Nota para Da Vinci*:
-*Nota para Lorena*:
-
-## OBSERVACIONES TÉCNICAS
-
-
-[ESTADO: EN ESPERA]
+### 3. Deslizamiento Umbrío (Viaje Sombrío)
+*   **Coste:** 8 AG
+*   **Lore:** Viaje instantáneo a través de las venas del mundo umbrío.
