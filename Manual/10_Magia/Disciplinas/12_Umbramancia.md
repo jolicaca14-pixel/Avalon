@@ -2,136 +2,83 @@
 
 ## Hechizos Menores (Trucos)
 
-### 1. Sombra de Noth (Sombra Viviente)
+### Sombra de Noth (Sombra Viviente)
 **TIPO [ACCIÓN] (Coste: 0 AG)**
 Haces que una sombra se mueva o cambie de forma.
+*Lore: "Las sombras son los ecos de lo que fue y el susurro de lo que será." — Noth, el Exiliado.*
 
-### 2. Drenaje de Sombra (Toque de Noth)
-*   **Nivel:** Menor
-*   **Coste de Aguante (AG):** 1
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 20 metros
-*   **Duración:** Instantáneo
-*   **Etiquetas:** Ofensivo, Movilidad
-*   **Descripción:** Un tentáculo de sombra se extiende hacia una criatura. Realizas un ataque de hechizo a distancia. Si impacta, recibe 1d8 de daño necrótico y su velocidad se reduce en 3 metros por un turno.
+### Drenaje de Sombra (Toque de Noth)
+**TIPO [ACCIÓN] (Coste: 1 AG)**
+Un tentáculo de sombra se extiende hacia una criatura a 20m. Realizas un ataque de hechizo a distancia. Si impacta, recibe **1d8 [NECRÓTICO]** y su velocidad se reduce en 3 metros por un turno.
 
-### 3. Paso Sombrío (Danza de la Viuda)
-*   **Nivel:** Menor
-*   **Coste de Aguante (AG):** 1
-*   **Tiempo de Lanzamiento:** 1 acción bonus
-*   **Alcance:** Personal
-*   **Duración:** 1 ronda
-*   **Etiquetas:** Movilidad
-*   **Descripción:** Te vuelves invisible mientras te mueves. Te teletransportas 3 metros a un espacio desocupado que puedas ver. La invisibilidad termina si atacas o lanzas un hechizo.
+### Paso Sombrío (Danza de la Viuda)
+**TIPO [ACCIÓN BONUS] (Coste: 1 AG)**
+Te teletransportas 3 metros a un espacio desocupado que puedas ver. Te vuelves invisible mientras te mueves; el efecto termina si atacas o lanzas un hechizo.
 
 ---
 
 ## Hechizos Básicos
 
-### 1. Manto de Sombras (Velo de la Viuda Negra)
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 2
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** Toque
-*   **Duración:** Concentración, hasta 1 hora (Mantenimiento: 1 AG/turno)
-*   **Etiquetas:** Utilidad
-*   **Descripción:** Tocas a una criatura voluntaria. La criatura tiene ventaja en las pruebas de Sigilo mientras permanezca en la penumbra o la oscuridad.
+### Aguijón de la Dama de Luto (Daga de Sombras)
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+Creas una daga de sombra solidificada y la lanzas. Ataque de hechizo a distancia. Daño: **1d8 [PERFORANTE]**.
+*Lore: "La Dama no llora por los vivos, sino por aquellos que aún no saben que han muerto." — Proverbio de Bremont.*
 
-### 2. Oscuridad
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 3
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 20 metros
-*   **Duración:** Concentración, hasta 10 minutos (Mantenimiento: 1 AG/turno)
-*   **Etiquetas:** Utilidad
-*   **Descripción:** Creas una esfera de 5 metros de radio de oscuridad mágica. La oscuridad anula incluso la visión en la oscuridad.
+### Manto de Sombras (Velo de la Viuda Negra)
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+*(Mantenimiento: 1 AG/turno)*. Tocas a una criatura voluntaria. Tiene ventaja en las pruebas de Sigilo mientras permanezca en la penumbra o la oscuridad.
 
-### 3. Tentáculos de Oscuridad (Abrazo de la Fosa)
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 3
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 30 metros
-*   **Duración:** Concentración, hasta 1 minuto (Mantenimiento: 1 AG/turno)
-*   **Etiquetas:** Ofensivo, Movilidad
-*   **Descripción:** Una criatura que puedas ver es agarrada por zarcillos de sombra. Debe hacer una salvación de Fuerza. Si falla, queda apresada y recibe 1d6 de daño necrótico al principio de cada uno de sus turnos.
+### Oscuridad
+**TIPO [ACCIÓN] (Coste: 3 AG)**
+*(Mantenimiento: 1 AG/turno)*. Creas una esfera de 5 metros de radio de oscuridad mágica que anula incluso la visión en la oscuridad.
 
-### 4. Sombra Acosadora
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 2
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 30 metros
-*   **Duración:** Concentración, hasta 10 minutos (Mantenimiento: 1 AG/turno)
-*   **Descripción:** Eliges a una criatura que puedas ver. Una esquirla de tu sombra se adhiere a ella sin que lo note.
+### Tentáculos de Oscuridad (Abrazo de la Fosa)
+**TIPO [ACCIÓN] (Coste: 3 AG)**
+*(Mantenimiento: 1 AG/turno)*. Una criatura a 30m debe hacer una salvación de Fuerza o quedar apresada, recibiendo **1d6 [NECRÓTICO]** al inicio de sus turnos.
 
-### 5. Imagen Tenebrosa
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 3
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 20 metros
-*   **Duración:** 1 minuto
-*   **Descripción:** Creas una réplica ilusoria y silenciosa de una criatura u objeto hecha de sombras.
+### Sombra Acosadora
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+*(Mantenimiento: 1 AG/turno)*. Una esquirla de tu sombra se adhiere a una criatura a 30m sin que lo note.
+*Lore: "Nunca estás solo si tienes una sombra, y nunca estás seguro si esa sombra no es tuya."*
 
-### 6. Mirada Ofuscante
-*   **Nivel:** Básico
-*   **Coste de Aguante (AG):** 2
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 20 metros
-*   **Duración:** Instantáneo
-*   **Descripción:** Proyectas una sombra perturbadora sobre los ojos de una criatura. El objetivo debe hacer una salvación de Sabiduría. Si falla, sufre **1 acumulación de [OFUSCADO]**.
+### Imagen Tenebrosa
+**TIPO [ACCIÓN] (Coste: 3 AG)**
+Creas una réplica ilusoria y silenciosa de una criatura u objeto hecha de sombras (Duración: 1 minuto).
+
+### Mirada Ofuscante
+**TIPO [ACCIÓN] (Coste: 2 AG)**
+Proyectas una sombra sobre los ojos de una criatura a 20m. Salvación de Sabiduría o sufre **1 acumulación de [OFUSCADO]**.
 
 ---
 
 ## Hechizos Mayores
 
-### 1. Hoja de Sombra (Colmillo de Umbra)
-*   **Nivel:** Mayor
-*   **Coste de Aguante (AG):** 5
-*   **Tiempo de Lanzamiento:** 1 acción bonus
-*   **Alcance:** Personal
-*   **Duración:** Concentración, hasta 1 minuto (Mantenimiento: 2 AG/turno)
-*   **Etiquetas:** Ofensivo
-*   **Descripción:** Creas una espada de sombras en tu mano.
+### Hoja de Sombra (Colmillo de Umbra)
+**TIPO [ACCIÓN BONUS] (Coste: 5 AG)**
+*(Mantenimiento: 2 AG/turno)*. Creas una espada de sombras en tu mano que dura hasta 1 minuto.
 
-### 2. Puerta de Sombras
-*   **Nivel:** Mayor
-*   **Coste de Aguante (AG):** 6
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 20 metros
-*   **Duración:** Concentración, hasta 1 minuto (Mantenimiento: 2 AG/turno)
-*   **Etiquetas:** Movilidad, Utilidad
-*   **Descripción:** Creas dos portales vinculados en dos áreas de oscuridad que puedas ver.
+### Puerta de Sombras
+**TIPO [ACCIÓN] (Coste: 6 AG)**
+*(Mantenimiento: 2 AG/turno)*. Creas dos portales vinculados en dos áreas de oscuridad que puedas ver a 20m.
+*Lore: "La distancia es una mentira que solo las sombras se atreven a desmentir."*
 
 ---
 
 ## Hechizos de Ritual / Supremos
 
-### 1. Caminar por la Sombra
-*   **Nivel:** Ritual
-*   **Coste de Aguante (AG):** 12
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** Personal
-*   **Duración:** 1 hora
-*   **Etiquetas:** Movilidad, Utilidad
-*   **Descripción:** Tú y hasta cinco criaturas voluntarias os deslizáis hacia el Plano de las Sombras.
+### Caminar por la Sombra
+**TIPO [RITUAL] (Coste: 12 AG)**
+Tú y hasta cinco criaturas voluntarias os deslizáis hacia el Plano de las Sombras durante 1 hora.
 
-### 2. Oscuridad Hambrienta
-*   **Nivel:** Ritual
-*   **Coste de Aguante (AG):** 14
-*   **Tiempo de Lanzamiento:** 1 acción
-*   **Alcance:** 30 metros
-*   **Duración:** Concentración, hasta 1 minuto (Mantenimiento: 3 AG/turno)
-*   **Etiquetas:** Ofensivo
-*   **Descripción:** Creas una esfera de 6 metros de radio de oscuridad y frío mordiente.
+### Oscuridad Hambrienta
+**TIPO [ACCIÓN] (Coste: 14 AG)**
+*(Mantenimiento: 3 AG/turno)*. Creas una esfera de 6 metros de radio de oscuridad y frío mordiente.
 
-### 3. Círculo de Teletransporte Sombrío
-*   **Nivel:** Supremo
-*   **Coste de Aguante (AG):** 18 (Ritual)
-*   **Tiempo de Lanzamiento:** 10 minutos
-*   **Alcance:** 3 metros
-*   **Duración:** 1 ronda
-*   **Etiquetas:** Movilidad, Utilidad
-*   **Descripción:** Dibujas un círculo oscuro en el suelo que se conecta con una red de portales sombríos.
+### Círculo de Teletransporte Sombrío
+**TIPO [SUPREMO / RITUAL] (Coste: 18 AG)**
+Dibujas un círculo oscuro que se conecta con una red de portales sombríos.
 
-### 4. El Abrazo de la Nada (Plaga de Sombras)
+### El Abrazo de la Nada (Plaga de Sombras)
 **TIPO [ACCIÓN] (Coste: 10 AG)**
-Área de 10m. Daño: **5d8 [NECRÓTICO]**. Aplica 3 stacks de **[OSCURECIDO]**.
+Invocas criaturas sombrías en un área de 10m. Daño: **5d8 [NECRÓTICO]**. Aplica 3 stacks de **[OSCURECIDO]**.
+*Lore: "Al final, todo lo que queda es el silencio y el frío abrazo de la nada."*
