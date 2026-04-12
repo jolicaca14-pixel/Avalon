@@ -40,3 +40,11 @@ Este documento recopila las historias y leyendas detrás de algunos de los hechi
 *   **Las Fosas de Ma'karr**: Abismos naturales en la Región Sur. Se dice que son grietas en la realidad que conectan directamente con el Vacío de **Noth**, sirviendo como puntos de origen para los terrores Umbra.
 *   **Noth**: Entidad primordial (o lugar consciente) pre-existente a la creación. Es el vacío puro, el hambre de las sombras y el fin de toda luz.
 *   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado. Se dice que el reloj no mide el tiempo, sino la agonía de la luz, permitiendo a su portador saltar entre momentos de oscuridad absoluta.
+
+---
+
+## EL VACÍO GRIS
+Un plano de existencia donde la luz y la sombra se anulan mutuamente. Se dice que Noth reside aquí, atrapado en un instante eterno de desesperación tras su exilio.
+
+### Reliquias de Noth
+El exilio no fue el fin de la influencia de Noth. Sus posesiones personales, imbuidas de la esencia del Vacío Gris, se han manifestado en el mundo físico. El **Reloj de Sombras** es el más conocido, nacido de las lágrimas de frustración que se cristalizaron en sus engranajes. Es un recordatorio constante de que, aunque el tiempo se detuvo para el dios exiliado, su poder sigue latiendo al ritmo de las sombras.
