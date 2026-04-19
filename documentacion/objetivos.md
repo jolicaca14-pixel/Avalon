@@ -10,3 +10,9 @@
 - [x] Informe de viabilidad de Dungy.
 - [x] Estandarización técnica de Cipher.
 - [x] Integración final de Scribe.
+
+## Hitos de la Sesión 2
+- [x] Procesar el Reloj de Sombras de Noth.
+- [x] Crear la sección de Artefactos en el Manual.
+- [x] Generar un nuevo artefacto de DaVinci.
+- [x] Validar viabilidad técnica de nuevos objetos.
