@@ -10,3 +10,9 @@
 - [x] Informe de viabilidad de Dungy.
 - [x] Estandarización técnica de Cipher.
 - [x] Integración final de Scribe.
+
+## Hitos de la Sesión 2: El Despertar de los Artefactos
+- [x] Integrar el Reloj de Sombras de Noth en el manual.
+- [x] Validar mecánicas de artefactos por Dungy.
+- [x] Desarrollar una nueva habilidad de Umbramancia.
+- [x] Mantener la Regla del 40% en nuevas adiciones.
