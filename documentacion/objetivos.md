@@ -10,3 +10,9 @@
 - [x] Informe de viabilidad de Dungy.
 - [x] Estandarización técnica de Cipher.
 - [x] Integración final de Scribe.
+
+## Sesión 2: El Despertar de los Artefactos
+- [x] Integrar el *Reloj de Sombras de Noth* en el manual oficial.
+- [x] Establecer la estructura de `Manual/09_Equipo/`.
+- [x] Procesar al menos una nueva propuesta de equipo (Manto de la Viuda Negra).
+- [x] Mantener la Regla del 40% en las nuevas incorporaciones.
