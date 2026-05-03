@@ -30,7 +30,7 @@ Este documento recopila las historias y leyendas detrás de algunos de los hechi
 *   **Kaiser, el Rey de la Montaña**: Un legendario gigante de piedra que, según los cuentos de los enanos, podía levantar montañas con sus propias manos. Su "puño" es el símbolo máximo de la fuerza de la tierra.
 *   **El Rey de Hierro**: El último gran monarca de los enanos de la Ciudadela de Acero. Era un maestro del magnetismo, capaz de moldear el metal con la mente y crear prisiones inquebrantables.
 *   **Nosferatu**: Un antiguo linaje de vampiros originario de Sylkaria. Su líder más famoso, **Valerius, el Conde Eterno**, codificó las leyes de la muerte. Se les recuerda por su habilidad para corromper la sangre y el alma.
-*   **Lady Aranea**: Figura histórica de la Era de los Conflictos y patrona de los espías. Perfeccionó técnicas de ocultación y trampas de sombra, moviéndose como una "Viuda Negra" entre las sombras de las mansiones de Bremont.
+*   **Lady Aranea**: Figura histórica de la Era de los Conflictos y patrona de los espías. Perfeccionó técnicas de ocultación y trampas de sombra, moviéndose como una "Viuda Negra" entre las sombras de las mansiones de Bremont. Las leyendas dicen que su guardia personal, conocidas como las *Hijas de la Seda*, portaban mantos que absorbían la luz, permitiéndoles desvanecerse a plena vista.
 
 ### LUGARES Y OBJETOS MÍTICOS
 
@@ -39,4 +39,4 @@ Este documento recopila las historias y leyendas detrás de algunos de los hechi
 *   **Muralla de Atlas**: En la antigüedad, se creía que las grandes cordilleras eran los restos del titán Atlas. Este hechizo invoca una fracción de esa resistencia primordial para crear una barrera inamovible.
 *   **Las Fosas de Ma'karr**: Abismos naturales en la Región Sur. Se dice que son grietas en la realidad que conectan directamente con el Vacío de **Noth**, sirviendo como puntos de origen para los terrores Umbra.
 *   **Noth**: Entidad primordial (o lugar consciente) pre-existente a la creación. Es el vacío puro, el hambre de las sombras y el fin de toda luz.
-*   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado. Se dice que el reloj no mide el tiempo, sino la agonía de la luz, permitiendo a su portador saltar entre momentos de oscuridad absoluta.
+*   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado durante su largo aislamiento en las Fosas de Ma'karr. El reloj no mide las horas, sino la densidad de la negrura circundante. Sus manecillas de hueso de espectro vibran cuando la luz se desvanece, permitiendo al portador sintonizarse con el flujo de las sombras para realizar saltos instantáneos que desafían la percepción mortal. Se dice que cada uso del reloj consume un eco de la luz del alma del portador, reemplazándola gradualmente con la paz gélida del Vacío.
