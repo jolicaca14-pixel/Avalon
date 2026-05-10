@@ -10,3 +10,9 @@
 - [x] Informe de viabilidad de Dungy.
 - [x] Estandarización técnica de Cipher.
 - [x] Integración final de Scribe.
+
+## Hitos de la Sesión 2: El Despertar de los Artefactos
+- [x] Procesar e integrar el "Reloj de Sombras de Noth".
+- [x] Crear la sección oficial de "Artefactos" en el Manual de Equipo.
+- [x] Generar y auditar una nueva idea creativa de DaVinci.
+- [x] Mantener la integridad del canon y la regla del 40%.
