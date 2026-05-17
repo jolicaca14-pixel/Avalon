@@ -10,3 +10,10 @@
 - [x] Informe de viabilidad de Dungy.
 - [x] Estandarización técnica de Cipher.
 - [x] Integración final de Scribe.
+
+## Hitos de la Sesión 2: El Despertar de los Artefactos
+- [x] Auditoría de viabilidad de Umbramancia V3 y Reloj de Sombras.
+- [x] Estandarización de nuevos hechizos y artefactos.
+- [x] Integración de la disciplina de Umbramancia V3 en el Manual.
+- [x] Creación de la sección de Equipo/Artefactos en el Manual.
+- [x] Sincronización de Lore en la Biblia de Mundo.
