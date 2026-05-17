@@ -15,7 +15,7 @@ Este documento presenta una versión revisada y re-costeada del grimorio de Umbr
 *   **Coste de Aguante (AG):** 0
 *   **Descripción:** Haces que una sombra se mueva o cambie de forma de manera antinatural.
 
-### 2. Toque Sombrío
+### 2. Toque Sombrío (Caricia de la Viuda Negra)
 *   **Coste de Aguante (AG):** 1
 *   **Descripción:** Un ataque de hechizo cuerpo a cuerpo que inflige 1d4 de daño necrótico. Si atacas desde una sombra, el objetivo sufre 1 acumulación de **Oscurecido**.
 
@@ -51,7 +51,7 @@ Este documento presenta una versión revisada y re-costeada del grimorio de Umbr
 *   **Coste de Aguante (AG):** 5 (Mantenimiento: 2)
 *   **Descripción:** Te vuelves invisible. El efecto termina si atacas o lanzas un hechizo.
 
-### 2. Atadura Sombría
+### 2. Atadura Sombría (Cadenas de la Fosa de Ma'karr)
 *   **Coste de Aguante (AG):** 5
 *   **Descripción:** Tentáculos de sombra brotan del suelo y intentan apresar a un objetivo, aplicando el estado **Enredado**.
 
