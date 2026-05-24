@@ -39,4 +39,7 @@ Este documento recopila las historias y leyendas detrás de algunos de los hechi
 *   **Muralla de Atlas**: En la antigüedad, se creía que las grandes cordilleras eran los restos del titán Atlas. Este hechizo invoca una fracción de esa resistencia primordial para crear una barrera inamovible.
 *   **Las Fosas de Ma'karr**: Abismos naturales en la Región Sur. Se dice que son grietas en la realidad que conectan directamente con el Vacío de **Noth**, sirviendo como puntos de origen para los terrores Umbra.
 *   **Noth**: Entidad primordial (o lugar consciente) pre-existente a la creación. Es el vacío puro, el hambre de las sombras y el fin de toda luz.
-*   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado. Se dice que el reloj no mide el tiempo, sino la agonía de la luz, permitiendo a su portador saltar entre momentos de oscuridad absoluta.
+*   **El Reloj de Sombras de Noth**: Artefacto legendario creado por el teje-sombras exiliado durante su destierro al Plano de las Sombras. Se dice que el reloj no mide el tiempo cronológico, sino el goteo de la esencia umbría y la agonía de la luz, permitiendo a su portador saltar entre momentos de oscuridad absoluta.
+
+#### Los Vestigios del Exilio
+Durante su Gran Exilio, la deidad Noth dejó tras de sí objetos impregnados de su melancolía y poder. Estos "Vestigios" no son meras herramientas, sino fragmentos de la voluntad de una deidad que se niega a ser olvidada. Quien porta el Reloj de Sombras o se cubre con el Velo de Penumbra, siente el peso del vacío y el eco de los pasos de Noth entre los pliegues de la realidad.
