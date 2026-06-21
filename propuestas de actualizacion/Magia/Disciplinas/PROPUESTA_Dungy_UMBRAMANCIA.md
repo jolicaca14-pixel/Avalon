@@ -83,4 +83,4 @@ Este documento presenta una versión revisada y re-costeada del grimorio de Umbr
 ## OBSERVACIONES TÉCNICAS
 
 
-[ESTADO: EN ESPERA]
+[ESTADO: PROCESADO]
