@@ -23,6 +23,6 @@ Ataque de hechizo a distancia. Daño: **1d8 [PERFORANTE]**.
 **3. NOTAS PARA SCRIBE:**
 Reemplazar la sección de hechizos en `Manual/10_Magia/Disciplinas/12_Umbramancia.md`.
 
-**[ESTADO: EN ESPERA]**
+**[ESTADO: IMPLEMENTADO]**
 
 > **LOG:** Procesado PROPUESTA_Dungy_UMBRAMANCIA -> Generado Actualizacion_Umbramancia. Sintaxis: 100%.
